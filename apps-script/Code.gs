@@ -3,7 +3,7 @@
 // First-time setup: follow SETUP.md, then run setup() from the editor.
 
 // ===================== SETTINGS (not secret) =====================
-const GEMINI_MODEL      = 'gemini-3.8-flash';
+const GEMINI_MODEL      = 'gemini-helium';
 const USE_GOOGLE_SEARCH = true;   // look up official nutrition info for named restaurants/brands (needs paid Gemini tier)
 const USE_USDA          = true;   // look up items in USDA FoodData Central when no official numbers were found
 const USE_OPEN_FOOD_FACTS = true; // backup lookup for packaged products not found in USDA
